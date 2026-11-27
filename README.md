@@ -7,7 +7,7 @@ Very small and simple game engine written in C++ with OpenGL and GLUT, on top of
 The engine provides a scene system, an `.obj` model loader and a fixed-timestep game loop, while the game itself is implemented as a set of scripts that use it.
 
 ## Features
-**Engine**
+### Engine
 * Scene-based architecture: each scene (main game, end screen) implements its own initialization, update, render and input handling, and the game switches between them
 * Base `Solid` class that gives every object position, speed, orientation, angular speed, color, texture coordinates and transparency, with a common `Render` / `Update` interface
 * Custom `Vector2D` and `Vector3D` templates with the usual vector operations
@@ -16,7 +16,7 @@ The engine provides a scene system, an `.obj` model loader and a fixed-timestep 
 * Camera object and on-screen text rendering for the HUD
 * Keyboard input handling for both regular keys and arrow keys, with separate press and release events to allow smooth continuous movement
 
-**Space Invaders**
+### Space Invaders
 * Hit detection between projectiles, enemies and the player through bounding checks on position
 * Points for every enemy destroyed, and a lives system for the player
 * Progressive difficulty: every time the whole formation is destroyed, the wave restarts with faster enemies
