@@ -3,7 +3,7 @@
 * **Context:** Bachelor's Degree Project
 
 ## Overview
-Very small and simple game engine written in C++ with OpenGL and GLUT, on top of which a Space Invaders own simplified implementation has been built.
+Very small and simple game engine written in C++ with OpenGL and GLUT, on top of which a *Space Invaders* own simplified implementation has been built.
 The engine provides a scene system, an `.obj` model loader and a fixed-timestep game loop, while the game itself is implemented as a set of scripts that use it.
 
 ## Features
