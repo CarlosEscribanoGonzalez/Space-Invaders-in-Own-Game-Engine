@@ -1,7 +1,7 @@
 ## Project Information
 * **Creation date**: November 23, 2022
-* **Context:** Bachelor's Degree Project
-* **Team size:** 2
+* **Context**: Bachelor's Degree Project
+* **Team size**: 2
 
 ## Overview
 Very small and simple game engine written in C++ with OpenGL and GLUT, on top of which a *Space Invaders* own simplified implementation has been built.
