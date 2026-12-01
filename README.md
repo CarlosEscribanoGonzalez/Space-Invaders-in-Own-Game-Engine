@@ -1,6 +1,7 @@
 ## Project Information
 * **Creation date**: November 23, 2022
 * **Context:** Bachelor's Degree Project
+* **Team size:** 2
 
 ## Overview
 Very small and simple game engine written in C++ with OpenGL and GLUT, on top of which a *Space Invaders* own simplified implementation has been built.
@@ -35,3 +36,6 @@ The engine provides a scene system, an `.obj` model loader and a fixed-timestep 
 * Open the `.sln` file in Visual Studio
 * Build and run the project
 * Move with **A** / **D** or the arrow keys, and shoot with **Space** or **W**
+
+## Disclaimer
+This project started from a minimal base code provided by the professor; the game and the engine built on top of it are our own work.
